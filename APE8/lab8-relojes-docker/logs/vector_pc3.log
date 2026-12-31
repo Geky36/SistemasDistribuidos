@@ -1,0 +1,4 @@
+[pc3] Vectores de Tiempo UDP activo en 5004 | W inicial = [0, 0, 0, 0, 0]
+[RECV] pc2 -> pc3 | msg="Mensaje concurrente de PC2" | V_rec=[0, 1, 0, 0, 0] | W_antes=[0, 0, 0, 0, 0] | max=[0, 1, 0, 0, 0] | W_final=[0, 1, 1, 0, 0]
+[RECV] pc1 -> pc3 | msg="Mensaje concurrente de PC1" | V_rec=[1, 0, 0, 0, 0] | W_antes=[0, 1, 1, 0, 0] | max=[1, 1, 1, 0, 0] | W_final=[1, 1, 2, 0, 0]
+  [RELACIÓN vs recepción previa] (pc2: [0, 1, 0, 0, 0]) vs (pc1: [1, 0, 0, 0, 0]) => CONCURRENTES (a || b)

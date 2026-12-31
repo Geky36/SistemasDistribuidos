@@ -1,0 +1,4 @@
+[pc5] Esclavo Berkeley TCP activo en 5002 | offset inicial=-720.000s | hora=2026-12-31 01:42:17.852 UTC
+[pc5] Enviada hora local al coordinador: 2026-12-31 01:46:15.485 UTC (offset=-720.000s)
+[pc5] Orden recibida: "Ajusta tu reloj sumando +132.080687 segundos"
+[pc5] Hora antes=2026-12-31 01:46:16.302 UTC -> Hora ajustada=2026-12-31 01:48:28.383 UTC (nuevo offset=-587.919s)

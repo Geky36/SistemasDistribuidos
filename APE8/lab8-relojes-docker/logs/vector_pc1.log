@@ -1,0 +1,2 @@
+[pc1] Vectores de Tiempo UDP activo en 5004 | W inicial = [0, 0, 0, 0, 0]
+[SEND] pc1 -> pc3 | msg="Mensaje concurrente de PC1" | W_antes=[0, 0, 0, 0, 0] -> V_enviado=[1, 0, 0, 0, 0]

@@ -1,0 +1,12 @@
+=== [pc1] Coordinador Berkeley (offset inicial=-600.000s) ===
+  Hora inicial pc1: 2026-12-31 01:48:14.841 UTC
+  [pc2] hora=2026-12-31 01:53:14.878 UTC | RTT=20.940 ms | diff(compensado)=+299.989798 s
+  [pc3] hora=2026-12-31 01:43:14.963 UTC | RTT=66.093 ms | diff(compensado)=-300.032850 s
+  [pc4] hora=2026-12-31 01:51:15.114 UTC | RTT=131.318 ms | diff(compensado)=+179.934515 s
+  [pc5] hora=2026-12-31 01:46:15.485 UTC | RTT=256.611 ms | diff(compensado)=-120.127993 s
+  Promedio de diferencias (offset global): +11.952694 s sobre 5 nodos
+  [pc1] Autoajuste: +11.952694 s | antes=2026-12-31 01:48:15.743 UTC -> ahora=2026-12-31 01:48:27.695 UTC
+  [pc2] Enviado 'Ajusta tu reloj sumando -288.037104 segundos' | ACK hora=2026-12-31 01:48:27.728 UTC
+  [pc3] Enviado 'Ajusta tu reloj sumando +311.985544 segundos' | ACK hora=2026-12-31 01:48:27.832 UTC
+  [pc4] Enviado 'Ajusta tu reloj sumando -167.981821 segundos' | ACK hora=2026-12-31 01:48:28.016 UTC
+  [pc5] Enviado 'Ajusta tu reloj sumando +132.080687 segundos' | ACK hora=2026-12-31 01:48:28.383 UTC

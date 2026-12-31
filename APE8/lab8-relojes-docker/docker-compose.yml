@@ -1,0 +1,113 @@
+services:
+  pc1:
+    build: .
+    container_name: pc1
+    hostname: pc1
+    environment:
+      - NODE_NAME=pc1
+      - NODE_IP=192.168.1.10
+      - NODE_INDEX=0
+    volumes:
+      - ./app:/app
+      - ./logs:/logs
+    cap_add:
+      - NET_ADMIN
+    networks:
+      lan_distribuidos:
+        ipv4_address: 192.168.1.10
+    command: ["sleep", "infinity"]
+
+  pc2:
+    build: .
+    container_name: pc2
+    hostname: pc2
+    environment:
+      - NODE_NAME=pc2
+      - NODE_IP=192.168.1.11
+      - NODE_INDEX=1
+    volumes:
+      - ./app:/app
+      - ./logs:/logs
+    cap_add:
+      - NET_ADMIN
+    networks:
+      lan_distribuidos:
+        ipv4_address: 192.168.1.11
+    command: ["sleep", "infinity"]
+
+  pc3:
+    build: .
+    container_name: pc3
+    hostname: pc3
+    environment:
+      - NODE_NAME=pc3
+      - NODE_IP=192.168.1.12
+      - NODE_INDEX=2
+    volumes:
+      - ./app:/app
+      - ./logs:/logs
+    cap_add:
+      - NET_ADMIN
+    networks:
+      lan_distribuidos:
+        ipv4_address: 192.168.1.12
+    command: ["sleep", "infinity"]
+
+  pc4:
+    build: .
+    container_name: pc4
+    hostname: pc4
+    environment:
+      - NODE_NAME=pc4
+      - NODE_IP=192.168.1.13
+      - NODE_INDEX=3
+    volumes:
+      - ./app:/app
+      - ./logs:/logs
+    cap_add:
+      - NET_ADMIN
+    networks:
+      lan_distribuidos:
+        ipv4_address: 192.168.1.13
+    command: ["sleep", "infinity"]
+
+  pc5:
+    build: .
+    container_name: pc5
+    hostname: pc5
+    environment:
+      - NODE_NAME=pc5
+      - NODE_IP=192.168.1.14
+      - NODE_INDEX=4
+    volumes:
+      - ./app:/app
+      - ./logs:/logs
+    cap_add:
+      - NET_ADMIN
+    networks:
+      lan_distribuidos:
+        ipv4_address: 192.168.1.14
+    command: ["sleep", "infinity"]
+
+  capture:
+    build:
+      context: .
+      dockerfile: Dockerfile.capture
+    profiles: ["capture"]
+    network_mode: host
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    volumes:
+      - ./captures:/captures
+
+networks:
+  lan_distribuidos:
+    driver: bridge
+    internal: true
+    driver_opts:
+      com.docker.network.bridge.name: br-sd-lab8
+    ipam:
+      config:
+        - subnet: 192.168.1.0/24
+          gateway: 192.168.1.1

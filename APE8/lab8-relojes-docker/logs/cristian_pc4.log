@@ -1,0 +1,10 @@
+=== [pc4] Resultado Cristian ===
+  Offset inicial (desfase) : -420.000 s
+  t1 (envío cliente)       : 1798680751.491761 (2026-12-31 01:32:31.491 UTC)
+  t2 (hora servidor PC1)   : 1798681171.634731 (2026-12-31 01:39:31.634 UTC)
+  t3 (recepción cliente)   : 1798680751.635022 (2026-12-31 01:32:31.635 UTC)
+  RTT = t3 - t1            : 143.261 ms
+  Delay = RTT / 2          : 71.631 ms
+  Nuevo_Tiempo = t2+Delay  : 1798681171.706361 (2026-12-31 01:39:31.706 UTC)
+  Ajuste aplicado          : +420.071339 s (nuevo offset=+0.071339 s)
+  Error residual vs PC1*   : +71.336 ms (*asumiendo PC1 en offset=0)

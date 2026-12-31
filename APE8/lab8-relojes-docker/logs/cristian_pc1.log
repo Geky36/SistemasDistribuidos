@@ -1,0 +1,5 @@
+[pc1] Servidor Cristian UDP activo en puerto 5001 (offset=+0.000s)
+[pc1] Req de pc2 (192.168.1.11) -> enviado t2=2026-12-31 01:39:19.616 UTC
+[pc1] Req de pc3 (192.168.1.12) -> enviado t2=2026-12-31 01:39:26.499 UTC
+[pc1] Req de pc4 (192.168.1.13) -> enviado t2=2026-12-31 01:39:31.634 UTC
+[pc1] Req de pc5 (192.168.1.14) -> enviado t2=2026-12-31 01:39:36.950 UTC
